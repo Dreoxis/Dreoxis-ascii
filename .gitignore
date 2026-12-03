@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Vidéos (ne pas publier de contenu protégé)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+
+# Système
+.DS_Store
+Thumbs.db
