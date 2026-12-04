@@ -1,4 +1,4 @@
-# ascii-video
+# Dreoxis-ascii
 
 Small python scripts that turn a video into colored ascii. You can play it straight in the terminal or export it as an mp4.
 
@@ -13,8 +13,8 @@ There are three scripts:
 Python 3.9+.
 
 ```
-git clone https://github.com/YOUR_USERNAME/ascii-video.git
-cd ascii-video
+git clone https://github.com/Dreoxis/Dreoxis-ascii.git
+cd Dreoxis-ascii
 pip install -r requirements.txt
 ```
 
